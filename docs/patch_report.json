@@ -1,0 +1,78 @@
+{
+ "structural": [
+  {
+   "file": "main.9a45a3ff.js",
+   "find": "try{const e=(0,o.G6)(\"API_ADVERTISE_CONTENT_COVER\");return(await new Promise((n=",
+   "n": 1
+  },
+  {
+   "file": "main.9a45a3ff.js",
+   "find": "try{const e=(0,o.G6)(\"API_ADVERTISE_ALL\");return(await new Promise((n=>{a.Ay.fet",
+   "n": 1
+  },
+  {
+   "file": "main.9a45a3ff.js",
+   "fn": "static/jmapp3apk/version.json?t="
+  },
+  {
+   "file": "main.9a45a3ff.js",
+   "fn": "static/jmapp3apk/build.enc?v="
+  },
+  {
+   "file": "main.9a45a3ff.js",
+   "find": "alert(\"\\u6b64\\u7f51\\u5740\\u65e0\\u6cd5\\u4f7f\\u7528\\uff0c\\u8bf7\\u53bb\\u5b98\\u65b9\\",
+   "n": 1
+  },
+  {
+   "file": "main.9a45a3ff.js",
+   "find": "alert(\"\\u6b64\\u7f51\\u5740\\u65e0\\u6cd5\\u4f7f\\u7528\\uff0c\\u8bf7\\u53bb\\u5b98\\u65b9\\",
+   "n": 1
+  },
+  {
+   "file": "main.9a45a3ff.js",
+   "find": "lng:\"zh-TW\",fallbackLng:\"zh-TW\"",
+   "n": 1
+  },
+  {
+   "file": "main.9a45a3ff.js",
+   "find": "langCode:\"0\",lang:\"TW\"",
+   "n": 1
+  },
+  {
+   "file": "main.9a45a3ff.js",
+   "find": "localStorage.setItem(\"langCode\",\"0\")",
+   "n": 1
+  },
+  {
+   "file": "main.9a45a3ff.js",
+   "find": "s=JSON.parse(localStorage.getItem(\"adsList\"))||{},l=JSON.parse(localStorage.getI",
+   "n": 1
+  },
+  {
+   "file": "7044.34d24731.chunk.js",
+   "find": "const Ne=()=>{re&&!fe||(",
+   "n": 1
+  },
+  {
+   "file": "7044.34d24731.chunk.js",
+   "find": "be=(0,T.S0)(3e3)",
+   "n": 1
+  },
+  {
+   "file": "6695.c978d81b.chunk.js",
+   "find": "ee&&(se?B(!0):P((0,a.A)((0,a.A)({},E),{},{watchAds:!0})))",
+   "n": 1
+  },
+  {
+   "file": "5840.e3cd4ea2.chunk.js",
+   "find": "G=e=>{const{onNext:t}=e,{t:s}=(0,n.Bd)(),i=(0,X.S0)(3e3);return",
+   "n": 1
+  }
+ ],
+ "chars": 2061,
+ "words": 18,
+ "jsonSwap": {
+  "oldLen": 37760,
+  "newLen": 37835
+ }
+}
