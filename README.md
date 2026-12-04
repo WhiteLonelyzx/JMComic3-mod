@@ -1,3 +1,12 @@
+## 下载
+
+两个下载源，任选其一：
+
+- **GitHub**：https://github.com/WhiteLonelyzx/JMComic3-mod/releases
+- **备用（自建）**：https://lonixbox.xyz/mods/root/jmcomic3/
+
+> 两处内容一致；GitHub 打不开时走备用。
+
 # JMComic3-mod
 
 在官方 **JMComic3 v2.1.11**（`com.a7m3p9xv.t6qk2z8.app`）APK 上做的客户端改版补丁：去广告、全简体、本地会员状态。
